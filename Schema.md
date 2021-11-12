@@ -116,6 +116,8 @@
 * index on `trail_id`
 * users will be able to upload multiple photos of a trail.
 
+## Bonus: (want to add functionality for users to add more tags)
+
 ## `Trail Tags`
 | column name  | data type   | details  |
 |---|---|---|
