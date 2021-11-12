@@ -69,6 +69,7 @@
 | `park_name` | string  | not null, indexed |
 | `city` | string  | not null |
 | `state` | string  | not null |
+| `park_type` | string  | not null |
 | `acreage` | integer  | not null |
 | `park_description` | text  | not null |
 | `contact` | string |  |
@@ -79,6 +80,7 @@
 | `updated_at`  |  datetime  | not null  |
 
 * index on `park_name` so users can search by park name
+* `park type` is state or national park
 
 
 ## `Trail Preferences`
