@@ -75,6 +75,7 @@
 
 * `park_id` references `parks`
 * index on `park_id`
+
 *`route_type` is either ([see here](https://support.alltrails.com/hc/en-us/articles/360019246371-What-are-the-trail-route-types-)): Loop, Out-and-Back, Point-to-Point
 * index on `trail_name` so users can search by trail name
 
