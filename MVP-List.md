@@ -7,7 +7,6 @@ OffBeatenPath, an All Trails clone, is an application that allows users to find 
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (leaving reviews and uploading photos)
-* Users 
 
 ## 3. Create search functionality for trails and parks (including google maps API) (11/21/2021, 4 days)
 * Users can see profile information about trails (see schema)
