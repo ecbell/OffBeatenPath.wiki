@@ -85,7 +85,7 @@
 | `id`  | integer  | not null, primary key  |
 | `park_name` | string  | not null, indexed |
 | `city` | string  | not null |
-| `state` | string  | not null |
+| `state/region` | string  | not null |
 | `country` | string  | not null |
 | `park_type` | string  | not null |
 | `acreage` | integer  | not null |
