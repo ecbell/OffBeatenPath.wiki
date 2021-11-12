@@ -7,6 +7,8 @@
 | `first_name` | string  | not null  |
 | `first_last` | string  | not null  |
 | `email` | string  | not null, indexed, unique |
+| `city` | string  |  |
+| `state` | string  | |
 | `password_digest`  | string  | not null  |
 | `session_token`  | string   | not null, indexed, unique  |
 | `created_at`  |  datetime  | not null  |
@@ -22,11 +24,14 @@
 | `id`  | integer  | not null, primary key  |
 | `author_id` | integer  | not null, indexed, foreign key  |
 | `trail_id` | integer  | not null, indexed, foreign key  |
-| `title` | string  | not null |
 | `star_rating` | integer | not null |
+| `activity_type` | string | not null |
+| `title` | string  | not null |
 | `body` | text  | not null |
 | `created_at`  |  datetime  | not null  |
 | `updated_at`  |  datetime  | not null  |
+
+* `activity type` is a selection of backpacking, bike touring, bird watching, camping, cross-country skiing, fishing, hiking, horseback riding, mountain biking
 
 * `author_id` references `users`
 * index on `author_id`
@@ -65,7 +70,9 @@
 | `city` | string  | not null |
 | `state` | string  | not null |
 | `acreage` | integer  | not null |
-| `park_information` | text  | not null |
+| `park_description` | text  | not null |
+| `contact` | string |  |
+| `park_hours` | text |  |
 | `longitude` | float  | not null |
 | `latitude` | float  | not null |
 | `created_at`  |  datetime  | not null  |
@@ -82,14 +89,15 @@
 | `trail_id` | integer  | not null, indexed, foreign key |
 | `completion` | boolean  | not null |
 | `favorited` | boolean  | not null |
-| `created_at`  | datetime | not null |
-| `updated_at`  | datetime | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 * `user_id` references `users`
 * index on `user_id`
 * `trail_id` references `trails`
 * index on `trail_id`
 * restrict uniqueness of [`user_id`, `trail_id`]
+
 
 ## `Trail Photos`
 | column name  | data type   | details  |
@@ -98,6 +106,7 @@
 | `user_id` | integer  | not null, indexed, foreign key |
 | `trail_id` | integer  | not null, indexed, foreign key |
 | `photo` | string  | not null |
+| `description` | string  | not null |
 | `created_at`  | datetime | not null |
 | `updated_at`  | datetime | not null |
 
@@ -107,3 +116,16 @@
 * index on `trail_id`
 * users will be able to upload multiple photos of a trail.
 
+## `Trail Tags`
+| column name  | data type   | details  |
+|---|---|---|
+| `id`  | integer  | not null, primary key |
+| `trail_id` | integer  | not null, indexed, foreign key |
+| `tags` | string  | |
+| `description` | string  | not null |
+| `created_at`  | datetime | not null |
+| `updated_at`  | datetime | not null |
+
+* `trail_id` references `trails`
+* index on `trail_id`
+* `tags` are - attractions: beach, cave, city walk, event, forest, historic site, hot springs, lake, pub walk, rails trails, river views waterfalls - suitability: dog friendly, paved, kid friendly, partially paved, wheelchair friendly, stroller friendly - activity type: backpacking, bike touring, bird watching, camping, cross-country skiing, fishing, hiking, horseback riding, mountain biking
