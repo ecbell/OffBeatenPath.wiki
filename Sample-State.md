@@ -1,41 +1,103 @@
 ```js
 {
   entities: {
-    chirps: {
+    users: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        firstName: "Jane",
+        lastName: "Doe",
+        email: "trial_email@123.com",
+        city: "Boulder",
+        state: "Colorado",
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        firstName: "John",
+        lastName: "Doe",
+        email: "trial2_email@123.com",
+        city: "San Francisco",
+        state: "California",
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        firstName: "Bob",
+        lastName: "Smith",
+        email: "trial4_email@123.com",
+        city: "Louisville",
+        state: "Kentucky",
       }
     },
-    users: {
+    reviews: {
       11: {
         id: 11,
-        username: "blue_macaw",       
+        authorId: 1,
+        trailId: 22,
+        starRating: 5,
+        activityType: "via ferrata",
+        activityDate: "12/19/2019",
+        title: "Awesome Hike!",
+        body: "I loved the hike. Well-paved routes",          
       },
       25: {
         id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        authorId: 10,
+        trailId: 52,
+        starRating: 5,
+        activityType: "skiing",
+        activityDate: "11/19/2021",
+        title: "Snowy Paradise for skiing",
+        body: "This was a great mountain to ski down",
       }
     },
-    likes: {
+    trailConditions: {
         1: {
            id: 1, 
-           userId: 2,
-           chirpId: 1
-        }
-    }
+           trailId: 52,
+           reviewId: 25,
+           tags: "Great!" 
+        },
+        2: {
+           id: 2, 
+           trailId: 52,
+           reviewId: 25,
+           tags: "Scramble Snow" 
+        },
+        3: {
+           id: 3, 
+           trailId: 11,
+           reviewId: 1,
+           tags: "Rocky" 
+        },
+        4: {
+           id: 4, 
+           trailId: 11,
+           reviewId: 1,
+           tags: "Great!" 
+        },
+    },
+
+   reviews: {
+        11: {
+           id: 11,
+          authorId: 1,
+          trailId: 22,
+          starRating: 5,
+          activityType: "via ferrata",
+          activityDate: "12/19/2019",
+          title: "Awesome Hike!",
+          body: "I loved the hike. Well-paved routes",          
+       },
+        25: {
+         id: 25,
+         authorId: 10,
+         trailId: 52,
+         starRating: 5,
+         activityType: "skiing",
+         activityDate: "11/19/2021",
+         title: "Snowy Paradise for skiing",
+         body: "This was a great mountain to ski down",
+       }
+     },
   },
   ui: {
     loading: true/false,
