@@ -73,7 +73,7 @@
            trailId: 11,
            reviewId: 1,
            tags: "Great!" 
-        },
+        }
      },
      trails: {
         11: {
@@ -219,7 +219,7 @@
            park_hours: "",
            longitude: 86.43985749,
            latitude: -36.49385798,          
-        },
+        }
      },
     userTrailPreferences: {
       1: {
@@ -237,21 +237,22 @@
         favorited: true,
       },
     },
-    userTrailPreferences: {
+    trailPhotos: {
       1: {
         id: 1,
         userId: 20,
         trailId: 10,
-        completion: true,
-        favorited: true,
+        photo: "url_string",
+        caption: "our fun hike!",
       },
       2: {
         id: 2,
-        userId: 30,
-        trailId: 10,
-        completion: false,
-        favorited: true,
-      },
+        userId: 20,
+        trailId: 20,
+        photo: "url_string",
+        caption: "a great day",
+      }
+    }
   },
   ui: {
     loading: true/false,
@@ -259,7 +260,8 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    sign up: ["first and last name cannot be blank"],
+    review: [""]
   },
   session: { currentUserId: 25 }
 }
