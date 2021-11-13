@@ -43,7 +43,7 @@
         authorId: 2,
         trailId: 1,
         starRating: 5,
-        activityType: "camping",
+        activityType: "backpacking",
         activityDate: "11/19/2021",
         title: "Loved my experience on this trail",
         body: "This was a great mountain hike, a little rocky, though",
@@ -61,7 +61,7 @@
            trailId: 1,
            reviewId: 1,
            tags: "Rocky" 
-        }
+        },
         3: {
            id: 3, 
            trailId: 1,
@@ -191,15 +191,15 @@
     userTrailPreferences: {
       1: {
         id: 1,
-        userId: 20,
-        trailId: 10,
+        userId: 3,
+        trailId: 2,
         completion: true,
         favorited: true,
       },
       2: {
         id: 2,
-        userId: 30,
-        trailId: 10,
+        userId: 2,
+        trailId: 1,
         completion: false,
         favorited: true,
       },
@@ -219,6 +219,20 @@
         photo: "url_string",
         caption: "a great day",
       }
+    },
+    trailFilterTags: {
+      1: {
+        id: 1,
+        trailId: 2,
+        tag: "river views",
+        topic: "attractions",
+      },
+      1: {
+        id: 1,
+        trailId: 2,
+        tag: "cave",
+        topic: "attractions",
+      },
     }
   },
   ui: {
