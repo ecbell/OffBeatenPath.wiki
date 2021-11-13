@@ -87,7 +87,9 @@
            description: "this is a heavily trafficked loop trail located near Pelham, 
            Alabama that features a waterfall and is rated as moderate. The trail is 
            primarily used for hiking, walking, and nature trips and is accessible 
-           year-round. Dogs are also able to use this trail.",    
+           year-round. Dogs are also able to use this trail.",
+           tips: "this trails can be hot, especially the climb back out at the end.  Bring plenty of water for the hike. There are 
+           restrooms and water fountains near the parking lot.",
            longitude: 86.43985749,
            latitude: -36.49385798,          
         },
@@ -103,7 +105,8 @@
            loop trail located near Yosemite Valley, California that features a 
            waterfall and is rated as difficult. The trail is primarily used for 
            hiking, camping, and backpacking and is best used from April until 
-           October.",    
+           October.",
+           tips: "",    
            longitude: 36.43985749,
            latitude: -86.49385798,          
        },
