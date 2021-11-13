@@ -111,7 +111,7 @@
 | `user_id` | integer  | not null, indexed, foreign key |
 | `trail_id` | integer  | not null, indexed, foreign key |
 | `completion` | boolean  | not null |
-| `favorited` | boolean  | not null |
+| `favorited` | boolean   | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
