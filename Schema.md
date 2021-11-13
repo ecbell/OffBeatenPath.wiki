@@ -157,6 +157,6 @@
 * `tag` is indexed in order to filter searches
 * `topic` is one of the following: attractions, suitability, activity type
 * `tags` fall under one of the three topics and can be the following: 
-      * attractions: beach, cave, city walk, event, forest, historic site, hot springs, lake, pub walk, rails trails, river views waterfalls
+* attractions: beach, cave, city walk, event, forest, historic site, hot springs, lake, pub walk, rails trails, river views waterfalls
 * suitability: dog friendly, paved, kid friendly, partially paved, wheelchair friendly, stroller friendly
 * activity type: backpacking, bike touring, bird watching, camping, cross-country skiing, fishing, hiking, horseback riding, mountain biking
