@@ -127,7 +127,7 @@
 | `user_id` | integer  | not null, indexed, foreign key |
 | `trail_id` | integer  | not null, indexed, foreign key |
 | `photo` | string  | not null |
-| `description` | string  | not null |
+| `caption` | string  |  |
 | `created_at`  | datetime | not null |
 | `updated_at`  | datetime | not null |
 
