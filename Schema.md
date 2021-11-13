@@ -67,6 +67,7 @@
 | `elevation_gain` | integer  | not null |
 | `route_type` | string  | not null  |
 | `description` | text  | not null |
+| `tips` | text  | |
 | `longitude` | float  | not null |
 | `latitude` | float  | not null |
 | `created_at`  |  datetime  | not null  |
