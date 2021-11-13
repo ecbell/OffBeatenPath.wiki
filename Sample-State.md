@@ -76,28 +76,20 @@
         },
     },
 
-   reviews: {
+   trails: {
         11: {
            id: 11,
-          authorId: 1,
-          trailId: 22,
-          starRating: 5,
-          activityType: "via ferrata",
-          activityDate: "12/19/2019",
-          title: "Awesome Hike!",
-          body: "I loved the hike. Well-paved routes",          
+           trailName: "primitive path",
+           parkId: 1,
+           difficulty: "medium",
+           length: 5,
+           elevationGain: "12/19/2019",
+           title: "Awesome Hike!",
+           body: "I loved the hike. Well-paved routes",          
        },
-        25: {
-         id: 25,
-         authorId: 10,
-         trailId: 52,
-         starRating: 5,
-         activityType: "skiing",
-         activityDate: "11/19/2021",
-         title: "Snowy Paradise for skiing",
-         body: "This was a great mountain to ski down",
-       }
      },
+
+
   },
   ui: {
     loading: true/false,
