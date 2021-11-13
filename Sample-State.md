@@ -59,6 +59,12 @@
         2: {
            id: 2, 
            trailId: 1,
+           reviewId: 1,
+           tags: "Rocky" 
+        }
+        3: {
+           id: 3, 
+           trailId: 1,
            reviewId: 2,
            tags: "Rocky" 
         }
@@ -170,10 +176,7 @@
            accessible and will fit on chairs less than 45 inches long and 25 inches wide. Most Ranger-led programs are accessible, and 
            hearing aids are available for these programs upon reservation. A special parking permit is available at the visitor center 
            or at the information desks of the museum for driving private vehicles in the gorge.
-
-           Service animals must be kept on a leash in the entire park. 
-           You can find more information about barrier-free paths and facilities here: 
-           https://www.nps.gov/zion/planyourvisit/accessibility.htm",
+           Service animals must be kept on a leash in the entire park.",
            contact: "Zion National Park
                      Springdale, UT 84767-1099
                      Visitor Information 1-435-772-3256",
