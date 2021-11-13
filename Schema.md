@@ -66,7 +66,6 @@
 | `length` | integer  | not null  |
 | `elevation_gain` | integer  | not null |
 | `route_type` | string  | not null  |
-| `elevation_gain` | integer  | not null |
 | `description` | text  | not null |
 | `longitude` | float  | not null |
 | `latitude` | float  | not null |
@@ -75,9 +74,12 @@
 
 * `park_id` references `parks`
 * index on `park_id`
+* index on `trail_name` so users can search by trail name
+* `elevation_gain` is measured in feet
+* `length` is measured in miles
+* `difficulty` is either "easy", "medium", "hard"
 
 * `route_type` is either ([see here](https://support.alltrails.com/hc/en-us/articles/360019246371-What-are-the-trail-route-types-)): Loop, Out-and-Back, Point-to-Point
-* index on `trail_name` so users can search by trail name
 
 ## `Parks`
 | column name  | data type   | details  |
