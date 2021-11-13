@@ -101,8 +101,8 @@
 
                  Hike up will take 1.5-2 hours. Coming down is another 1 hour. There is no water along the road so you will need to 
                  bring your own.",
-           longitude: 86.43985749,
-           latitude: -36.49385798,          
+           longitude: -112.95142,
+           latitude: 37.25976,          
         },
         2: {
            id: 2,
@@ -129,8 +129,8 @@
                   Be aware of the danger of entering the Narrows during thunderstorms or heavy rainstorms that in flash floods water 
                   rises rapidly and the quick and heavy flow can cause injury or death due to fast moving debris or being swept away and 
                   drowning.",    
-           longitude: 36.43985749,
-           latitude: -86.49385798,
+           longitude: -112.94829,
+           latitude: 37.293665,
          }          
        },
      parks: {
@@ -204,15 +204,15 @@
     trailPhotos: {
       1: {
         id: 1,
-        userId: 20,
-        trailId: 10,
+        userId: 1,
+        trailId: 1,
         photo: "url_string",
         caption: "our fun hike!",
       },
       2: {
         id: 2,
-        userId: 20,
-        trailId: 20,
+        userId: 1,
+        trailId: 2,
         photo: "url_string",
         caption: "a great day",
       }
