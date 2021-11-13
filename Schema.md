@@ -54,7 +54,8 @@
 * index on `trail_id`
 * `review_id` references `reviews`
 * index on `review_id`
-* `tags` are meant to be selected in the user review process to review the trail conditions. Selections are: Great!, Blowndown, Bridge out, Bugs, Closed, Fee, Flooded, Icy, Muddy, No shade, Off trail, Over grown, Private property, Rocky, Scramble Snow, Washed out
+* [`trail_id`, `review_id`, `tags`], unique: true
+* `tags` are meant to be selected by user as part of review process. Selections are: Great!, Blowndown, Bridge out, Bugs, Closed, Fee, Flooded, Icy, Muddy, No shade, Off trail, Over grown, Private property, Rocky, Scramble Snow, Washed out
 
 ## `Trails`
 | column name  | data type   | details  |
