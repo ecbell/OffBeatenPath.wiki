@@ -156,7 +156,7 @@
 * `trail_id` refers to `trails`
 * `trail_id` is indexed
 * `tag` is indexed in order to filter searches
-* [`tag`, `trail_id`, 'topic'], unique: true
+* [`tag`, `trail_id`, `topic`], unique: true
 * `topic` is one of the following: attractions, suitability, activity type
 * `tags` fall under one of the three topics and can be the following: 
 * attractions: beach, cave, city walk, event, forest, historic site, hot springs, lake, pub walk, rails trails, river views waterfalls
