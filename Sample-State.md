@@ -108,7 +108,8 @@
            October.",
            tips: "",    
            longitude: 36.43985749,
-           latitude: -86.49385798,          
+           latitude: -86.49385798,
+         }          
        },
      parks: {
         2: {
