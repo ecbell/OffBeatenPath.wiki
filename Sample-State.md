@@ -264,8 +264,10 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    sign up: ["first and last name cannot be blank"],
-    review: [""]
+    signUp: ["first and last name and email fields cannot be blank", "password length is too short"],
+    review: ["please rate the trail", "please list your activity type", "please fill out your date of activity", "text field can't be 
+            blank" ],
+    trailPhoto: ["please upload your photo" ]
   },
   session: { currentUserId: 25 }
 }
