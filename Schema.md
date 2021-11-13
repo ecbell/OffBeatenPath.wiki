@@ -40,7 +40,7 @@
 * index on `trail_id`
 * `star_rating` is a rating of a trail from 1 to 5 stars
 
-## `Trail Conditions`
+## `Trail Conditions Tags`
 | column name  | data type   | details  |
 |---|---|---|
 | `id`  | integer  | not null, primary key |
@@ -141,4 +141,24 @@
 
 
 ## Bonus: Add more tags on trails such as the following: 
-attractions: beach, cave, city walk, event, forest, historic site, hot springs, lake, pub walk, rails trails, river views waterfalls - suitability: dog friendly, paved, kid friendly, partially paved, wheelchair friendly, stroller friendly - activity type: backpacking, bike touring, bird watching, camping, cross-country skiing, fishing, hiking, horseback riding, mountain biking
+
+## `Trail Filter Tags`
+| column name  | data type   | details  |
+|---|---|---|
+| `id`  | integer  | not null, primary key |
+| `trail_id` | integer  | not null, indexed, foreign key |
+| `tag` | integer  | not null, indexed |
+| `topic` | integer  | not null |
+| `created_at`  | datetime | not null |
+| `updated_at`  | datetime | not null |
+
+* `trail_id` refers to `trails`
+* `trail_id` is indexed
+* `tag` is indexed in order to filter searches
+* `topic` is one of the following: attractions, suitability, activity type
+* `tags` fall under one of the three topics and can be the following: 
+         - attractions: beach, cave, city walk, event, forest, historic site, hot springs, lake, pub walk, rails trails, river views 
+            waterfalls
+         - suitability: dog friendly, paved, kid friendly, partially paved, wheelchair friendly, stroller friendly
+         - activity type: backpacking, bike touring, bird watching, camping, cross-country skiing, fishing, hiking, horseback riding, 
+           mountain biking
