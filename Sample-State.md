@@ -98,15 +98,6 @@
 
                          The parking lot here fills up quickly so be sure to arrive early. The road to the trail is also closed 
                          periodically to limit the number of visitors.",
-           tips: "If you are not afraid of heights, this trail is rather simple in summer, and even winter is somewhat mild in Zion. In 
-                  early February the temperature can reach 60F in late afternoon. The snow should be melted rather quickly. Hiking boots 
-                  are a must and additional traction is recommended. 
-
-                 There are very few people hiking up in winter. The feeling of having the place all to yourself is the main reason to 
-                 try this in the winter. Even if you are not afraid of heights, be prepared and act with caution.
-
-                 Hike up will take 1.5-2 hours. Coming down is another 1 hour. There is no water along the road so you will need to 
-                 bring your own.",
            longitude: -112.95142,
            latitude: 37.25976,          
         },
@@ -127,14 +118,7 @@
                          Canyon Scenic Drive. This route only includes the maintained trail. Those looking for a longer adventure can 
                          find the full Zion Narrows route that continues down the river past this trail's endpoint. There is water and a 
                          restroom at the trailhead. You’ll also have access to sandy areas near the end of the entrance to the Narrows 
-                         where you can cool your feet in the refreshing waters.",
-           tips: "Be careful on the rocks as they tend to be slippery.  
-                  Water shoes are recommended if you are planning to venture further up the Narrows to prevent slipping and cutting your 
-                  feet.  
-                  Paved trail can be icy in winter.  
-                  Be aware of the danger of entering the Narrows during thunderstorms or heavy rainstorms that in flash floods water 
-                  rises rapidly and the quick and heavy flow can cause injury or death due to fast moving debris or being swept away and 
-                  drowning.",    
+                         where you can cool your feet in the refreshing waters.",    
            longitude: -112.94829,
            latitude: 37.293665,
          }          
@@ -227,8 +211,8 @@
         tag: "river views",
         topic: "attractions",
       },
-      1: {
-        id: 1,
+      2: {
+        id: 2,
         trailId: 2,
         tag: "cave",
         topic: "attractions",
