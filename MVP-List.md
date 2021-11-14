@@ -8,25 +8,32 @@ OffBeatenPath, an All Trails clone, is an application that allows users to find 
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (leaving reviews and uploading photos)
 
-## 3. Create search functionality for trails and parks (including google maps API) (11/21/2021, 4 days)
+## 3. Create view park profile page and trail profile page (11/21/2021, 3 days)
 * Users can see profile information about trails (see schema)
-* Users can view map of trail
 * Users can view park profile page (see schema), which will have an aggregated list of hikes
+* Users will be able to search for parks and trails in a search bar (not on the map but via database). Users do not need to be logged in.
+
+## 4. Create functionality to view the trail and park on a map (11/24/2021, 2 days) 
+* Users can view map of trail
 * map of park is available
-* Users will be able to search for parks and trails. Users do not need to be logged in.
 
-## 4. Dashboard and Profile (11/25/2018, 2 days)
-* Users have a dashboard of their reviews, favorited hikes/parks in a list, photos, and completed hikes. 
-* Users can view other users' profile pages as well. 
+## 5. Dashboard and Profile (11/26/2018, 2 days)
+* Users can view on their profile: their reviews, favorited hikes/parks in a list, photos, and completed hikes. 
 
-## 5. Reviews (11/27/2021, 1 day)
+## 6. Reviews (11/27/2021, 1 day)
 * users can view a list of reviews next to the trails
 * users can create/edit/delete reviews on trail profiles
 * users will be able to leave their type of activity and trail conditions on the review
 
-## 6. Photos (11/28/2021, 1 day)
+
+## 7. Production README (12/01/2021, 0.5 days)
+
+## Bonus:
+### Photos (11/28/2021, 1 day)
 * users can upload a photo on trail profile
 * users can also edit their photo caption and delete their photos
 * photos can be seen on user profile too.
 
-## 7. Production README (12/01/2021, 0.5 days)
+## Profile
+* Users can view other users' profile pages. 
+* Users can follow each other
