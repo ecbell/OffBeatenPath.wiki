@@ -1,4 +1,4 @@
-Welcome to the OffBeatenPath wiki!
+Welcome to the OffBeatenPath wiki! 
 
 1. [MVP List](https://github.com/ecbell/OffBeatenPath/wiki/MVP-List)
 
