@@ -1,7 +1,10 @@
 Welcome to the OffBeatenPath wiki! 
+The OffBeatenPath app is a clone of All Trails and represents my capstone fullstack project at App Academy. For OffBeatenPath, a user can create a profile, search for parks and trails to hike (with map functionality) as well as leave reviews! 
 
-1. [MVP List](https://github.com/ecbell/OffBeatenPath/wiki/MVP-List)
+Here is the [placeholder link] to the live site.
 
-1. [Schema](https://github.com/ecbell/OffBeatenPath/wiki/Schema)
+* [MVP List](https://github.com/ecbell/OffBeatenPath/wiki/MVP-List)
 
-1. [Sample State](https://github.com/ecbell/OffBeatenPath/wiki/Sample-State)
+* [Schema](https://github.com/ecbell/OffBeatenPath/wiki/Schema)
+
+* [Sample State](https://github.com/ecbell/OffBeatenPath/wiki/Sample-State)
