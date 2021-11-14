@@ -1,4 +1,4 @@
-### Note: Preferences and Tags are a Bonus. They have been added in here as an example.
+* Note: userTrailPreferences, trailConditionsTags and trailFilterTags are a Bonus. They have been added in here as an example.
 
 ```js
 {
@@ -223,14 +223,10 @@
   },
   ui: {
     loading: true/false,
-    modal: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    signUp: ["first and last name and email fields cannot be blank", "password length is too short"],
-    review: ["please rate the trail", "please list your activity type", "please fill out your date of activity", "text field can't be 
-            blank" ],
-    trailPhoto: ["please upload your photo" ]
+    login: ["Login failed. Please check your email and password."],
+    signUp: ["Enter your first name.", "Enter your last name.", "Password must be 6 characters long.", "Email is not valid."]
   },
   session: { currentUserId: 25 }
 }
