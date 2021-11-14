@@ -1,11 +1,11 @@
 # Postgres Database Schema
 
-## `Users`
+## `users`
 | column name  | data type   | details  |
 |---|---|---|
 | `id`  | integer  | not null, primary key  |
 | `first_name` | string  | not null  |
-| `first_last` | string  | not null  |
+| `last_name` | string  | not null  |
 | `email` | string  | not null, indexed, unique |
 | `city` | string  |  |
 | `state` | string  |  |
@@ -18,7 +18,7 @@
 * index on `session_token`, unique: true
 
 
-## `Reviews`
+## `reviews`
 | column name  | data type   | details  |
 |---|---|---|
 | `id`  | integer  | not null, primary key  |
@@ -40,24 +40,8 @@
 * index on `trail_id`
 * `star_rating` is a rating of a trail from 1 to 5 stars
 
-## `Trail Conditions Tags`
-| column name  | data type   | details  |
-|---|---|---|
-| `id`  | integer  | not null, primary key |
-| `trail_id` | integer  | not null, indexed, foreign key |
-| `review_id` | integer  | not null, indexed, foreign key |
-| `tags` | string  | |
-| `created_at`  | datetime | not null |
-| `updated_at`  | datetime | not null |
 
-* `trail_id` references `trails`
-* index on `trail_id`
-* `review_id` references `reviews`
-* index on `review_id`
-* [`trail_id`, `review_id`, `tags`], unique: true
-* `tags` are meant to be selected by user as part of review process. Selections are: Great!, Blowndown, Bridge out, Bugs, Closed, Fee, Flooded, Icy, Muddy, No shade, Off trail, Over grown, Private property, Rocky, Scramble Snow, Washed out
-
-## `Trails`
+## `trails`
 | column name  | data type   | details  |
 |---|---|---|
 | `id`  | integer  | not null, primary key  |
@@ -68,7 +52,6 @@
 | `elevation_gain` | integer  | not null |
 | `route_type` | string  | not null  |
 | `description` | text  | not null |
-| `tips` | text  | |
 | `longitude` | float  | not null |
 | `latitude` | float  | not null |
 | `created_at`  |  datetime  | not null  |
@@ -83,13 +66,13 @@
 
 * `route_type` is either ([see here](https://support.alltrails.com/hc/en-us/articles/360019246371-What-are-the-trail-route-types-)): Loop, Out-and-Back, Point-to-Point
 
-## `Parks`
+## `parks`
 | column name  | data type   | details  |
 |---|---|---|
 | `id`  | integer  | not null, primary key  |
 | `park_name` | string  | not null, indexed |
 | `city` | string  | not null |
-| `state/region` | string  | not null |
+| `state_region` | string  | not null |
 | `country` | string  | not null |
 | `park_type` | string  | not null |
 | `acreage` | integer  | not null |
@@ -105,24 +88,7 @@
 * `park type` is state or national park
 
 
-## `User Trail Preferences`
-| column name  | data type   | details  |
-|---|---|---|
-| `id`  | integer  | not null, primary key |
-| `user_id` | integer  | not null, indexed, foreign key |
-| `trail_id` | integer  | not null, indexed, foreign key |
-| `completion` | boolean  | not null |
-| `favorited` | boolean   | not null |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
-
-* `user_id` references `users`
-* index on `user_id`
-* `trail_id` references `trails`
-* index on `trail_id`
-* restrict uniqueness of [`user_id`, `trail_id`]
-
-## `Trail Photos`
+## `trail_photos`
 | column name  | data type   | details  |
 |---|---|---|
 | `id`  | integer  | not null, primary key |
@@ -141,9 +107,40 @@
 * this is not coupled with a review
 
 
-## Bonus: Add more tags on trails such as the following: 
+## Bonus: 
 
-## `Trail Filter Tags`
+## `trail_conditions_tags`
+| column name  | data type   | details  |
+|---|---|---|
+| `id`  | integer  | not null, primary key |
+| `review_id` | integer  | not null, indexed, foreign key |
+| `tag` | string  | |
+| `created_at`  | datetime | not null |
+| `updated_at`  | datetime | not null |
+
+* `review_id` references `reviews`
+* index on `review_id`
+* [`trail_id`, `review_id`, `tags`], unique: true
+* `tags` are meant to be selected by user as part of review process. Selections are: Great!, Blowndown, Bridge out, Bugs, Closed, Fee, Flooded, Icy, Muddy, No shade, Off trail, Over grown, Private property, Rocky, Scramble Snow, Washed out
+
+## `user_trail_preferences`
+| column name  | data type   | details  |
+|---|---|---|
+| `id`  | integer  | not null, primary key |
+| `user_id` | integer  | not null, indexed, foreign key |
+| `trail_id` | integer  | not null, indexed, foreign key |
+| `completion` | boolean  | not null |
+| `favorited` | boolean   | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+* `user_id` references `users`
+* index on `user_id`
+* `trail_id` references `trails`
+* index on `trail_id`
+* restrict uniqueness of [`user_id`, `trail_id`] 
+
+## `trail_filter_tags`
 | column name  | data type   | details  |
 |---|---|---|
 | `id`  | integer  | not null, primary key |
