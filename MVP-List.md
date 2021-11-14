@@ -20,7 +20,7 @@ OffBeatenPath, an All Trails clone, is an application that allows users to find 
 ## 5. Dashboard and Profile (11/26/2018, 2 days)
 * Users can view on their profile: own reviews, favorited hikes/parks in a list, photos, and completed hikes. 
 
-## 6. Reviews (11/27/2021, 1 day)
+## 6. Reviews (11/28/2021, 1 day)
 * users can view a list of reviews next to the trails
 * users can create/edit/delete reviews on trail profiles
 * users will be able to leave their type of activity and trail conditions on the review
