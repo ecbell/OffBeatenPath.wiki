@@ -1,3 +1,5 @@
+### Note: Preferences and Tags are a Bonus. They have been added in here as an example.
+
 ```js
 {
   entities: {
@@ -49,7 +51,7 @@
         body: "This was a great mountain hike, a little rocky, though",
       }
     },
-    trailConditions: {
+    trailConditionsTags: {
         1: {
            id: 1, 
            trailId: 1,
