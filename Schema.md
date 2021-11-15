@@ -86,6 +86,21 @@
 * index on `trail_id`
 * `star_rating` is a rating of a trail from 1 to 5 stars
 
+## `trail_conditions_tags`
+| column name  | data type   | details  |
+|---|---|---|
+| `id`  | integer  | not null, primary key |
+| `review_id` | integer  | not null, indexed, foreign key |
+| `tag` | string  | |
+| `created_at`  | datetime | not null |
+| `updated_at`  | datetime | not null |
+
+* `review_id` references `reviews`
+* index on `review_id`
+* [`trail_id`, `review_id`, `tags`], unique: true
+* `tags` are meant to be selected by user as part of review process. Selections are: Great!, Blowndown, Bridge out, Bugs, Closed, Fee, Flooded, Icy, Muddy, No shade, Off trail, Over grown, Private property, Rocky, Scramble Snow, Washed out
+
+## Bonus: 
 
 ## `trail_photos`
 | column name  | data type   | details  |
@@ -104,23 +119,6 @@
 * index on `trail_id`
 * users will be able to upload multiple photos of a trail.
 * this is not coupled with a review
-
-## `trail_conditions_tags`
-| column name  | data type   | details  |
-|---|---|---|
-| `id`  | integer  | not null, primary key |
-| `review_id` | integer  | not null, indexed, foreign key |
-| `tag` | string  | |
-| `created_at`  | datetime | not null |
-| `updated_at`  | datetime | not null |
-
-* `review_id` references `reviews`
-* index on `review_id`
-* [`trail_id`, `review_id`, `tags`], unique: true
-* `tags` are meant to be selected by user as part of review process. Selections are: Great!, Blowndown, Bridge out, Bugs, Closed, Fee, Flooded, Icy, Muddy, No shade, Off trail, Over grown, Private property, Rocky, Scramble Snow, Washed out
-
-## Bonus: 
-
 
 ## `user_trail_preferences`
 | column name  | data type   | details  |
