@@ -17,30 +17,6 @@
 * index on `email`, unique: true
 * index on `session_token`, unique: true
 
-
-## `reviews`
-| column name  | data type   | details  |
-|---|---|---|
-| `id`  | integer  | not null, primary key  |
-| `author_id` | integer  | not null, indexed, foreign key  |
-| `trail_id` | integer  | not null, indexed, foreign key  |
-| `star_rating` | integer | not null |
-| `activity_type` | string | not null |
-| `activity_date` | date | not null |
-| `title` | string  | not null |
-| `body` | text  | not null |
-| `created_at`  |  datetime  | not null  |
-| `updated_at`  |  datetime  | not null  |
-
-* `activity type` is a selection of backpacking, bike touring, bird watching, camping, cross-country skiing, fishing, hiking, horseback riding, mountain biking, rock climbing, scenic driving, skiing, via ferrata, walking
-
-* `author_id` references `users`
-* index on `author_id`
-* `trail_id` references `trails`
-* index on `trail_id`
-* `star_rating` is a rating of a trail from 1 to 5 stars
-
-
 ## `trails`
 | column name  | data type   | details  |
 |---|---|---|
@@ -88,6 +64,29 @@
 * `park type` is state or national park
 
 
+## `reviews`
+| column name  | data type   | details  |
+|---|---|---|
+| `id`  | integer  | not null, primary key  |
+| `author_id` | integer  | not null, indexed, foreign key  |
+| `trail_id` | integer  | not null, indexed, foreign key  |
+| `star_rating` | integer | not null |
+| `activity_type` | string | not null |
+| `activity_date` | date | not null |
+| `title` | string  | not null |
+| `body` | text  | not null |
+| `created_at`  |  datetime  | not null  |
+| `updated_at`  |  datetime  | not null  |
+
+* `activity type` is a selection of backpacking, bike touring, bird watching, camping, cross-country skiing, fishing, hiking, horseback riding, mountain biking, rock climbing, scenic driving, skiing, via ferrata, walking
+
+* `author_id` references `users`
+* index on `author_id`
+* `trail_id` references `trails`
+* index on `trail_id`
+* `star_rating` is a rating of a trail from 1 to 5 stars
+
+
 ## `trail_photos`
 | column name  | data type   | details  |
 |---|---|---|
@@ -106,9 +105,6 @@
 * users will be able to upload multiple photos of a trail.
 * this is not coupled with a review
 
-
-## Bonus: 
-
 ## `trail_conditions_tags`
 | column name  | data type   | details  |
 |---|---|---|
@@ -122,6 +118,9 @@
 * index on `review_id`
 * [`trail_id`, `review_id`, `tags`], unique: true
 * `tags` are meant to be selected by user as part of review process. Selections are: Great!, Blowndown, Bridge out, Bugs, Closed, Fee, Flooded, Icy, Muddy, No shade, Off trail, Over grown, Private property, Rocky, Scramble Snow, Washed out
+
+## Bonus: 
+
 
 ## `user_trail_preferences`
 | column name  | data type   | details  |
