@@ -38,3 +38,4 @@ OffBeatenPath, an All Trails clone, is an application that allows users to find 
 * Users can view other users' profile pages. 
 * Users can view favorited and completed trails
 * Users can follow each other
+* search with filter tags
