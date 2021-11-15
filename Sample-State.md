@@ -29,48 +29,6 @@
         state: "Kentucky",
       }
     },
-    reviews: {
-      1: {
-        id: 1,
-        authorId: 1,
-        trailId: 1,
-        starRating: 5,
-        activityType: "hike",
-        activityDate: "12/19/2019",
-        title: "Awesome Hike!",
-        body: "I loved the hike. Well-paved routes",          
-      },
-      2: {
-        id: 2,
-        authorId: 2,
-        trailId: 1,
-        starRating: 5,
-        activityType: "backpacking",
-        activityDate: "11/19/2021",
-        title: "Loved my experience on this trail",
-        body: "This was a great mountain hike, a little rocky, though",
-      }
-    },
-    trailConditionsTags: {
-        1: {
-           id: 1, 
-           trailId: 1,
-           reviewId: 1,
-           tags: "Great!" 
-        },
-        2: {
-           id: 2, 
-           trailId: 1,
-           reviewId: 1,
-           tags: "Rocky" 
-        },
-        3: {
-           id: 3, 
-           trailId: 1,
-           reviewId: 2,
-           tags: "Rocky" 
-        }
-     },
      trails: {
         1: {
            id: 1,
@@ -127,6 +85,48 @@
                        from late November to mid-February.",
            longitude: -112.83612,
            latitude: 37.16124,          
+        }
+     },
+reviews: {
+      1: {
+        id: 1,
+        authorId: 1,
+        trailId: 1,
+        starRating: 5,
+        activityType: "hike",
+        activityDate: "12/19/2019",
+        title: "Awesome Hike!",
+        body: "I loved the hike. Well-paved routes",          
+      },
+      2: {
+        id: 2,
+        authorId: 2,
+        trailId: 1,
+        starRating: 5,
+        activityType: "backpacking",
+        activityDate: "11/19/2021",
+        title: "Loved my experience on this trail",
+        body: "This was a great mountain hike, a little rocky, though",
+      }
+    },
+    trailConditionsTags: {
+        1: {
+           id: 1, 
+           trailId: 1,
+           reviewId: 1,
+           tags: "Great!" 
+        },
+        2: {
+           id: 2, 
+           trailId: 1,
+           reviewId: 1,
+           tags: "Rocky" 
+        },
+        3: {
+           id: 3, 
+           trailId: 1,
+           reviewId: 2,
+           tags: "Rocky" 
         }
      },
     userTrailPreferences: {
