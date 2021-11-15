@@ -73,7 +73,6 @@
 | `star_rating` | integer | not null |
 | `activity_type` | string | not null |
 | `activity_date` | date | not null |
-| `title` | string  | not null |
 | `body` | text  | not null |
 | `created_at`  |  datetime  | not null  |
 | `updated_at`  |  datetime  | not null  |
