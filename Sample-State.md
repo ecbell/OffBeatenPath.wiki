@@ -95,7 +95,6 @@
         starRating: 5,
         activityType: "hike",
         activityDate: "12/19/2019",
-        title: "Awesome Hike!",
         body: "I loved the hike. Well-paved routes",          
       },
       2: {
@@ -105,7 +104,6 @@
         starRating: 5,
         activityType: "backpacking",
         activityDate: "11/19/2021",
-        title: "Loved my experience on this trail",
         body: "This was a great mountain hike, a little rocky, though",
       }
     },
