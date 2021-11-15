@@ -97,7 +97,7 @@
 
 * `review_id` references `reviews`
 * index on `review_id`
-* [`trail_id`, `review_id`, `tags`], unique: true
+* [ `review_id`, `tag`], unique: true
 * `tags` are meant to be selected by user as part of review process. Selections are: Great!, Blowndown, Bridge out, Bugs, Closed, Fee, Flooded, Icy, Muddy, No shade, Off trail, Over grown, Private property, Rocky, Scramble Snow, Washed out
 
 ## Bonus: 
