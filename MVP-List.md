@@ -6,7 +6,7 @@ OffBeatenPath, an All Trails clone, is an application that allows users to find 
 ## 2. New account creation, login, and guest/demo login (11/19/2021, 2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (leaving reviews and uploading photos)
+* Users can't use certain features without logging in (leaving reviews)
 
 ## 3. Create trail profile page + map (11/21/2021, 2 days)
 * Users can see profile information about trails (see schema)
@@ -16,14 +16,14 @@ OffBeatenPath, an All Trails clone, is an application that allows users to find 
 * Users can see profile information about parks (see schema)
 * Users will be able to see the park on a map
 
-## 5. Dashboard and Profile (11/26/2018, 2 days)
-* Users can view on their profile: own reviews, favorited hikes/parks in a list, photos, and completed hikes. 
-* Users will be able to search for parks and trails.
-
-## 6. Reviews (11/28/2021, 2 days)
+## 5. Reviews (11/28/2021, 2 days)
 * users can view a list of reviews next to the trails
 * users can create/edit/delete reviews on trail profiles
 * users will be able to leave their type of activity and trail conditions on the review
+
+## 6. Profile (11/26/2018, 2 days)
+* Users can view on their profile: their own information and own reviews. 
+* Users will be able to search for parks and trails.
 
 ## 7. Production README (12/01/2021, 0.5 days)
 
@@ -36,4 +36,5 @@ OffBeatenPath, an All Trails clone, is an application that allows users to find 
 
 ## Profile
 * Users can view other users' profile pages. 
+* Users can view favorited and completed trails
 * Users can follow each other
