@@ -1,4 +1,4 @@
-* Note: userTrailPreferences, trailConditionsTags and trailFilterTags are a Bonus. They have been added in here as an example.
+* Note: userTrailPreferences and trailFilterTags are a Bonus. They have been added in here as an example.
 
 ```js
 {
