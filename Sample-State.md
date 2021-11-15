@@ -114,33 +114,10 @@
            acreage: 146,597,
            parkDescription: "Zion National Park is a unique landscape with high cliffs, narrow gorges and a beautiful view. The park has 
            many famous walks. Angels Landing is an intense switchback trail with truly spectacular views from the top of the canyon. 
-           Another famous hike is the unique Narrows "Trail", a very long hike through a river that lies between a steep gorge. Other 
+           Another famous hike is the unique Narrows Trail, a very long hike through a river that lies between a steep gorge. Other 
            notable trails include the East Rim Trail to the park's highest point, the Slot Canyon Subway Trail, and the family-friendly 
            but equally beautiful Kayenta Trail. There's also the paved Emerald Pools Trail and the more challenging West Rim Trail for 
-           backpackers.
-
-           Please note that some hikes in this park require a permit. Please inquire before your visit.
-
-           Tickets:
-
-           Private Vehicle: $ 35. Valid for 7 days.
-           Allows private, non-commercial vehicles (15 passengers maximum) and all residents of Zion National Park, including the Zion 
-           Canyon and Kolob Canyon areas.
-
-           Motorcycle: $ 30. Valid for 7 days.
-           Lets a non-commercial motorcycle enter Zion National Park, including the Zion Canyon and Kolob Canyon areas.
-
-           Per person: USD 20. Valid for 7 days.
-           Admits a person without a car to Zion National Park, including the Zion Canyon and Kolob Canyon areas. Usually used for 
-           cyclists, hikers and pedestrians. Young people under the age of 15 have free admission.
-
-           Accessibility: Accepts the Interagency Access Pass for free or discounted entry for U.S. citizens or permanent residents with 
-           permanent disabilities. The Zion Canyon Visitor Center and Human History Museum are wheelchair accessible and have accessible 
-           bathrooms and drinking fountains. Orientation films contain subtitles. All shuttle buses in the park are wheelchair 
-           accessible and will fit on chairs less than 45 inches long and 25 inches wide. Most Ranger-led programs are accessible, and 
-           hearing aids are available for these programs upon reservation. A special parking permit is available at the visitor center 
-           or at the information desks of the museum for driving private vehicles in the gorge.
-           Service animals must be kept on a leash in the entire park.",
+           backpackers.",
            contact: "Zion National Park
                      Springdale, UT 84767-1099
                      Visitor Information 1-435-772-3256",
