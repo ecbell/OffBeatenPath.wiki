@@ -81,25 +81,7 @@
            elevationGain: 1604,
            routeType: "Out & Back",
            description: "The Angels Landing Trail is a strenuous route in Zion National Park with steep drop-offs and very narrow 
-                         sections. The technical route and incredible views of Zion Canyon make this hike the most popular in Zion.
-
-                         Start by parking at The Grotto Trailhead or taking the West Rim Shuttle to The Grotto shuttle stop. Begin by                          
-                         crossing a bridge over the Virgin River. The first 2-miles of the West Rim Trail are a well-maintained paved 
-                         trail. Most of the path is sunny, but Refrigerator Canyon offers shade and often a cool breeze.
-
-                         Eventually, you’ll come to Walter's Wiggles, a set of 21 switchbacks that take their name from Walter Ruesch, 
-                         Zion National Park’s first superintendent. The last half-mile (0.8 km) follows a steep and narrow ridge from 
-                         Scout Lookout to Angels Landing itself, a fantastic observation point 1500 feet above Zion Canyon. Anchored 
-                         support chains are attached along some sections of the sheer cliff to assist your way up and down the carved 
-                         steps. You are rewarded with an excellent view of the main canyon at the top.
-
-                         Avoid standing near the edge at all times and do not hike the trail when it is wet, storming, or high winds are 
-                         present. If you are afraid of heights, this trail is not recommended. Give yourself plenty of time to hike this 
-                         trail before dark if starting late in the day. Although this is a popular hike all year round, summer 
-                         afternoons can get extremely hot so it is recommended to visit in the spring and fall.
-
-                         The parking lot here fills up quickly so be sure to arrive early. The road to the trail is also closed 
-                         periodically to limit the number of visitors.",
+                         sections. The technical route and incredible views of Zion Canyon make this hike the most popular in Zion.",
            longitude: -112.95142,
            latitude: 37.25976,          
         },
@@ -113,14 +95,10 @@
            routeType: "Out & Back",
            description: "The Zion Narrows Riverside Walk is a 1.9 mile heavily trafficked out and back trail located near Springdale, 
                          Utah that features a waterfall and is good for all skill levels. The trail is primarily used for hiking, 
-                         walking, running, and nature trips and is best used from March until October.Planning a trip to Zion to hike 
+                         walking, running, and nature trips and is best used from March until October.
                          
                          The Narrows should be on every outdoor enthusiast's bucket list. This route 
-                         along the Riverside Walk Trail is a relatively easy and paved out and back located at the end of the Zion 
-                         Canyon Scenic Drive. This route only includes the maintained trail. Those looking for a longer adventure can 
-                         find the full Zion Narrows route that continues down the river past this trail's endpoint. There is water and a 
-                         restroom at the trailhead. You’ll also have access to sandy areas near the end of the entrance to the Narrows 
-                         where you can cool your feet in the refreshing waters.",    
+                         along the Riverside Walk Trail is a relatively easy and paved out and back located at the end of the Zion Canyon Scenic Drive.",    
            longitude: -112.94829,
            latitude: 37.293665,
          }          
