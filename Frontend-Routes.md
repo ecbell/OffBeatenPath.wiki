@@ -1,6 +1,6 @@
 * Bullet list
- * Nested bullet
- * Sub-nested bullet etc
+  * Nested bullet
+    * Sub-nested bullet etc
 
 ### SessionForm
 * /login
