@@ -1,21 +1,27 @@
-* /
-  * Splash
-* /login
-  * SessionForm
-* /signup
-  * SessionForm
-* /parks/stateRegion/:parkName
-  * ParkProfileComponent
-* /trails/stateRegion/:trailName
-  * TrailProfileComponent
-* /members/:userId
-  * ProfileComponent
-* /members/:userId/edit
-  * ProfileComponentForm
-* /members/:userId/reviews
-  * userReviewsIndex
-* /review/new
-  * ReviewForm
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/parks/stateRegion/:parkName`
+  * `ParkProfileComponent`
+  * `TrailIndex`
+    * `TrailIndexItem`
+* `/trails/stateRegion/:trailName`
+  * `TrailProfileComponent`
+  * `ReviewIndex`
+    * `ReviewIndexItem`
+  * ReviewForm - new & edit
+* `/members/:userId`
+  * `ProfileComponent`
+* `/members/:userId/edit`
+  * `ProfileComponentForm`
+* `/members/:userId/reviews`
+  * `UserReviewsIndex`
+    * `ReviewIndexItem`
+* `/review/new`
+  * `ReviewForm`
 * /reviews/:reviewId/edit
   * ReviewForm
 
