@@ -8,6 +8,7 @@
 ### `users`
 * GET /api/users/:id - returns user profile page
 * POST /api/users - sign up
+* GET /api/users/:id/reviews
 
 ### `session`
 * POST /api/session - log in
@@ -22,11 +23,10 @@
 
 ### `trails`
 * GET /api/trails/:id - returns trails - this will also be a "GET" request for reviews associated to that trail.
-* GET /api/trails/search
 
 ### `parks`
 * GET /api/parks/:id - returns relevant park - this will also be a "GET" request for trails associated to that park.
 
 
 ### Search 
-* GET api/search/:query - to search across tables
+* GET api/search/:query - to search across trails and parks tables
