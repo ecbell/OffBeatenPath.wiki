@@ -10,7 +10,7 @@
   * TrailProfileComponent
 * /members/:userId
   * ProfileComponent
-*/members/:userId/edit
+* /members/:userId/edit
   * ProfileComponentForm
 * /members/:userId/reviews
   * userReviewsIndex
