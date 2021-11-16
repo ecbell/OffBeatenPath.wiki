@@ -8,7 +8,8 @@
 ### `users`
 * GET /api/users/:id - returns user profile page
 * POST /api/users - sign up
-* GET /api/users/:id/reviews
+* PATCH /api/users/:id - edit user information
+* GET /api/users/:id/reviews - show user reviews on the profile
 
 ### `session`
 * POST /api/session - log in
