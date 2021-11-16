@@ -23,5 +23,5 @@
 * `/review/new`
   * `ReviewForm`
 * `/reviews/:reviewId/edit`
-  * ReviewForm
+  * `ReviewForm`
 
