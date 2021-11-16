@@ -12,16 +12,16 @@
   * `TrailProfileComponent`
   * `ReviewIndex`
     * `ReviewIndexItem`
-  * ReviewForm - new & edit
+  * `ReviewForm` - new & edit
 * `/members/:userId`
   * `ProfileComponent`
-* `/members/:userId/edit`
+* `/my/profile/edit`
   * `ProfileComponentForm`
 * `/members/:userId/reviews`
   * `UserReviewsIndex`
     * `ReviewIndexItem`
 * `/review/new`
   * `ReviewForm`
-* /reviews/:reviewId/edit
+* `/reviews/:reviewId/edit`
   * ReviewForm
 
