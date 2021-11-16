@@ -1,17 +1,21 @@
-* Bullet list
-  * Nested bullet
-    * Sub-nested bullet etc
-
-### SessionForm
+* /
+  * Splash
 * /login
+  * SessionForm
 * /signup
-
-### ProfileComponent
-* /users/:userId
-
-### ReviewForm
+  * SessionForm
+* /parks/stateRegion/:parkName
+  * ParkProfileComponent
+* /trails/stateRegion/:trailName
+  * TrailProfileComponent
+* /members/:userId
+  * ProfileComponent
+*/members/:userId/edit
+  * ProfileComponentForm
+* /members/:userId/reviews
+  * userReviewsIndex
 * /review/new
-
-### ReviewForm - edit
-* /chirps/:chirpId/edit
+  * ReviewForm
+* /reviews/:reviewId/edit
+  * ReviewForm
 
