@@ -63,7 +63,6 @@
 * index on `park_name` so users can search by park name
 * `park type` is state or national park
 
-
 ## `reviews`
 | column name  | data type   | details  |
 |---|---|---|
@@ -77,15 +76,14 @@
 | `created_at`  |  datetime  | not null  |
 | `updated_at`  |  datetime  | not null  |
 
-* `activity type` is a selection of backpacking, bike touring, bird watching, camping, cross-country skiing, fishing, hiking, horseback riding, mountain biking, rock climbing, scenic driving, skiing, via ferrata, walking
-
 * `author_id` references `users`
 * index on `author_id`
 * `trail_id` references `trails`
 * index on `trail_id`
 * `star_rating` is a rating of a trail from 1 to 5 stars
+* `activity type` is a selection of backpacking, bike touring, bird watching, camping, cross-country skiing, fishing, hiking, horseback riding, mountain biking, rock climbing, scenic driving, skiing, via ferrata, walking
 
-## `trail_conditions_tags`
+## `trail_review_tags`
 | column name  | data type   | details  |
 |---|---|---|
 | `id`  | integer  | not null, primary key |
@@ -96,7 +94,7 @@
 
 * `review_id` references `reviews`
 * index on `review_id`
-* [ `review_id`, `tag`], unique: true
+* [`review_id`, `tag`], unique: true
 * `tags` are meant to be selected by user as part of review process. Selections are: Great!, Blowndown, Bridge out, Bugs, Closed, Fee, Flooded, Icy, Muddy, No shade, Off trail, Over grown, Private property, Rocky, Scramble Snow, Washed out
 
 ## Bonus: 
@@ -136,22 +134,34 @@
 * index on `trail_id`
 * restrict uniqueness of [`user_id`, `trail_id`] 
 
-## `trail_filter_tags`
+## `search_tags`
+| column name  | data type   | details  |
+|---|---|---|
+| `id`  | integer  | not null, primary key |
+| `topic` | string  | not null, indexed |
+| `tag` | string  | not null |
+| `created_at`  | datetime | not null |
+| `updated_at`  | datetime | not null |
+
+* `tag` is indexed for filtering searches
+* `topic` is one of the following: attractions, suitability, activity type, trail conditions
+
+* `tags` fall under one of the three topics and can be the following: 
+* attractions: beach, cave, city walk, event, forest, historic site, hot springs, lake, pub walk, rails trails, river views waterfalls
+* suitability: dog friendly, paved, kid friendly, partially paved, wheelchair friendly, stroller friendly
+* activity type: backpacking, bike touring, bird watching, camping, cross-country skiing, fishing, hiking, horseback riding, mountain biking
+
+## `trail_search_tags`
 | column name  | data type   | details  |
 |---|---|---|
 | `id`  | integer  | not null, primary key |
 | `trail_id` | integer  | not null, indexed, foreign key |
-| `tag` | integer  | not null, indexed |
-| `topic` | integer  | not null |
+| `tag_id` | integer  | not null, indexed, foreign key |
 | `created_at`  | datetime | not null |
 | `updated_at`  | datetime | not null |
 
 * `trail_id` refers to `trails`
 * `trail_id` is indexed
-* `tag` is indexed in order to filter searches
-* [`tag`, `trail_id`, `topic`], unique: true
-* `topic` is one of the following: attractions, suitability, activity type
-* `tags` fall under one of the three topics and can be the following: 
-* attractions: beach, cave, city walk, event, forest, historic site, hot springs, lake, pub walk, rails trails, river views waterfalls
-* suitability: dog friendly, paved, kid friendly, partially paved, wheelchair friendly, stroller friendly
-* activity type: backpacking, bike touring, bird watching, camping, cross-country skiing, fishing, hiking, horseback riding, mountain biking
+* `tag_id` refers to `tags`
+* `tag_id` is indexed
+* [`tag_id`, `trail_id`], unique: true
