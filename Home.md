@@ -12,3 +12,5 @@ Here is the [placeholder link] to the live site.
 * [Sample State](https://github.com/ecbell/OffBeatenPath/wiki/Sample-State)
 
 * [Backend Routes](https://github.com/ecbell/OffBeatenPath/wiki/Backend-Routes)
+
+* [Frontend Routes](https://github.com/ecbell/OffBeatenPath/wiki/Frontend-Routes)
