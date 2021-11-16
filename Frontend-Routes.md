@@ -15,8 +15,6 @@
   * `ReviewForm` - new & edit
 * `/members/:userId`
   * `ProfileComponent`
-* `/my/profile/edit`
-  * `ProfileComponentForm`
 * `/members/:userId/reviews`
   * `UserReviewsIndex`
     * `ReviewIndexItem`
