@@ -107,22 +107,19 @@
         body: "This was a great mountain hike, a little rocky, though",
       }
     },
-    trailConditionsTags: {
+    trailReviewTags: {
         1: {
            id: 1, 
-           trailId: 1,
            reviewId: 1,
            tags: "Great!" 
         },
         2: {
            id: 2, 
-           trailId: 1,
            reviewId: 1,
            tags: "Rocky" 
         },
         3: {
            id: 3, 
-           trailId: 1,
            reviewId: 2,
            tags: "Rocky" 
         }
@@ -159,20 +156,30 @@
         caption: "a great day",
       }
     },
-    trailFilterTags: {
+    search_tags: {
       1: {
         id: 1,
-        trailId: 2,
         tag: "river views",
         topic: "attractions",
       },
       2: {
         id: 2,
-        trailId: 2,
         tag: "cave",
         topic: "attractions",
+      }
+    },
+    trail_search_tags: {
+      1: {
+        id: 1,
+        trail_id: 1,
+        tag_id: 1
       },
-    }
+      2: {
+        id: 2,
+        trail_id: 1,
+        tag_id: 2
+      }
+    },
   },
   ui: {
     loading: true/false,
