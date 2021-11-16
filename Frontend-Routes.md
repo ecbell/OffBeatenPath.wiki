@@ -5,18 +5,12 @@
 * /login
 * /signup
 
-
-* /feed
-* ChirpIndex
-* ChirpIndexItem
+### ProfileComponent
 * /users/:userId
-* ProfileComponent
-* ChirpIndex
-* ChirpIndexItem
-* /chirps/new
-* ChirpForm
-* /chirps/:chirpId
-* ChirpShow
+
+* ReviewForm
+* /review/new
+
+* ReviewForm - edit
 * /chirps/:chirpId/edit
-* ChirpForm
-* © 2021 GitHub, Inc.
+
