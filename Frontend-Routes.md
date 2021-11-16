@@ -8,9 +8,9 @@
 ### ProfileComponent
 * /users/:userId
 
-* ReviewForm
+### ReviewForm
 * /review/new
 
-* ReviewForm - edit
+### ReviewForm - edit
 * /chirps/:chirpId/edit
 
