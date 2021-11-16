@@ -1,9 +1,11 @@
+### Splash
 * /
- ** Splash
- ** /login
-* SessionForm
+
+### SessionForm
+* /login
 * /signup
-* SessionForm
+
+
 * /feed
 * ChirpIndex
 * ChirpIndexItem
