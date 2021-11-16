@@ -21,10 +21,10 @@ GET / StaticPagesController#root
 
 
 ### `trails`
-* GET /api/trails/:id - returns trails - 
+* GET /api/trails/:id - returns trails - this will also be a "GET" request for reviews associated to that trail.
 
 ### `parks`
-* GET /api/parks/:id - returns relevant park (filtered by data/params) - this will also be a "GET" request for trails associated to that park.
+* GET /api/parks/:id - returns relevant park - this will also be a "GET" request for trails associated to that park.
 
 
 ### Search 
