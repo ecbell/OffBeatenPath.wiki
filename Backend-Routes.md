@@ -9,7 +9,6 @@
 * `GET /api/users/:id` - returns user profile page
 * `POST /api/users` - sign up
 * `PATCH /api/users/:id` - edit user information
-* `GET /api/users/:id/reviews` - show index of user reviews on own profile
 
 ### `session`
 * `POST /api/session` - log in
